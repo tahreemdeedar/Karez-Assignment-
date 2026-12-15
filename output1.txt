@@ -1,0 +1,209 @@
+>> ID 608531
+ID: 608531
+N   = 12
+PCT = 41
+VAR = 1
+M   = 15
+Q   = 12500
+R   = 13
+C   = 18
+SM  = 6
+DIR = 3
+KW  = 4
+KB  = 3
+NR  = 8
+K   = 20
+
+P0 SIGNATURE = 77265721
+
+>> ALL
+ID: 608531
+N   = 12
+PCT = 41
+VAR = 1
+M   = 15
+Q   = 12500
+R   = 13
+C   = 18
+SM  = 6
+DIR = 3
+KW  = 4
+KB  = 3
+NR  = 8
+K   = 20
+
+P0 SIGNATURE = 77265721
+
+No  Code    Type  Size   Demand      Location
+ 1  JJ-620  R      2189      164175  (19, 76)
+ 2  BU-838  F        14       42000  (99, 57)
+ 3  BP-568  R      2287      171525  (37, 92)
+ 4  DX-889  R      3560      267000  (3, 8)
+ 5  PT-349  R      4431      332325  (65, 13)
+ 6  VR-782  R      5415      406125  (85, 13)
+ 7  ZO-958  R      1884      141300  (95, 50)
+ 8  FK-864  F        40      120000  (42, 34)
+ 9  BD-906  R      5490      411750  (36, 93)
+10  MF-187  R       366       27450  (47, 16)
+11  OR-458  R      1212       90900  (36, 4)
+12  DE-679  R      5403      405225  (84, 18)
+Summary by type:
+  H: 0 mohallas, demand = 0
+  S: 0 mohallas, demand = 0
+  R: 10 mohallas, demand = 2417775
+  F: 2 mohallas, demand = 162000
+Total demand D = 2579775
+P1 SIGNATURE = 682756757
+
+V = 1057707
+9 6 12 5 4 3 1 7 11 10 8 2 
+0 0 0 0 0 406125 0 0 411750 0 0 239832 
+67312
+A: 2 9 0 21
+B: 0 0 40 40
+131340 42000 137220 213600 265273 40612 14130 120000 41175 2745 9090 40522 
+C: 2 0 9 48
+X1 = 88142: binary 2 (4), linear 2 (3)
+X2 = 50000: binary 2 (4), linear 2 (3)
+X3 = 250000: binary 7 (4), linear 7 (8)
+P2 SIGNATURE = 469866165
+
+No  Litres  Priority
+ 1    2400         5
+ 2    5100         3
+ 3    6300         7
+ 4    2000         3
+ 5    4400         8
+ 6    9000         4
+ 7    7800         5
+ 8    7900         1
+ 9    4100         2
+10    2000         6
+11    2000         6
+12    5800         7
+13    4400         8
+14    4700         3
+15    1400         4
+Best group: requests 1, 5, 10, 11, 15 (12200 litres, priority 29)
+Calls: Version 1 = 65535, Version 2 = 1376, Version 3 = 659
+SAME ANSWER IN ALL VERSIONS: YES
+Small test: Q4 = 7900, best group 1, 4 (4400 litres, priority 8), 20 calls
+P3 SIGNATURE = 10282759
+
+Height map:
+ 513 508 502 489 464 442 428 427 428 421 399 370 346 353 380 413 455 480
+ 509 504 503 488 466 436 418 412 416 415 399 374 345 353 367 401 432 460
+ 507 504 501 493 470 440 409 396 399 407 404 382 357 354 366 380 408 426
+ 499 493 491 485 471 442 406 381 381 395 400 386 359 359 358 370 381 399
+ 480 471 467 467 464 444 406 376 369 382 389 378 355 353 355 357 366 376
+ 457 447 441 447 453 442 410 376 366 371 377 363 343 344 347 349 355 364
+ 442 430 429 433 443 436 409 381 365 367 363 351 329 337 340 347 349 358
+ 435 429 423 428 431 426 405 379 368 362 358 340 326 331 345 345 351 354
+ 441 430 427 421 421 412 394 377 365 364 354 343 323 341 346 354 348 353
+ 442 435 422 415 405 394 379 364 361 358 358 342 332 340 354 349 346 342
+ 442 428 415 398 384 367 351 342 339 349 349 345 327 340 342 343 330 330
+ 428 415 396 378 356 335 318 307 313 323 336 330 319 323 329 323 316 313
+ 414 397 379 357 334 310 290 282 286 304 314 315 301 309 310 308 301 302
+Flow map:
+>>>>>>vvv>>>v<<<<<
+>>>o#>vvv>>>o<<<<v
+vvv>>>>vvv>>^^<<<v
+vvvv>>>vv<>>vvvvvv
+vvvv>>>>v<v>vvvvvv
+vvvv>>>>v<W>vvv<<<
+>>vvv>>>ov>>v<<<<<
+>>ovv>>>>>>>v<<o<<
+>>>vv>>vv>>>o<<^vv
+>>>vvvWvvv>>^<<vvv
+v#vvvvvvvvv>vvvvvv
+v>W>vv>vvvvvvvvvvv
+>>>>>o#o<<<>o<>>W<
+Basin map:
+HHHHHHHHHFFFFFFFFF
+MMMM#HHHHFFFFFFFFE
+LLLHHHHHHHFFFFFFFE
+LLLDHHHHHHEEEEEEEE
+LLLDHHHHHHIEEEEEEE
+LLLDHHHHHHIEEEEEEE
+LLLDDHHHHEEEEEEEEE
+LLLDDEEEEEEEEEEGGG
+DDDDDAAAAEEEEEEGCC
+DDDDDDJAAAEEEEECCC
+D#KDDDAAAAABBBCCCC
+DKKDDDAAAAABBBCCCC
+DDDDDD#AAAABBBCCCC
+Basin  Sink       Height  Type     Cells       Water
+  A    (12, 7)     282  NATURAL     21       98000
+  B    (12,12)     301  NATURAL      9       93600
+  C    (12,16)     301  WELL        17      131600
+  D    (12, 5)     310  NATURAL     32        9200
+  E    ( 8,12)     323  NATURAL     54      190000
+  F    ( 1,12)     345  NATURAL     24        2800
+  G    ( 7,15)     345  NATURAL      4       18400
+  H    ( 6, 8)     365  NATURAL     42         800
+  I    ( 5,10)     377  WELL         2        2000
+  J    ( 9, 6)     379  WELL         1        1600
+  K    (11, 2)     396  WELL         3           0
+  L    ( 7, 2)     423  NATURAL     18           0
+  M    ( 1, 3)     488  NATURAL      4           0
+Calls: 449 with memory, 1165 without
+P4 SIGNATURE = 497548911
+
+Pipes (15): AB AC AD AE AF BC BE BF CD CE CH DE DH EG FG
+Matrix A:
+ 0 1 1 1 1 1 0 0
+ 1 0 1 0 1 1 0 0
+ 1 1 0 1 1 0 0 1
+ 1 0 1 0 1 0 0 1
+ 1 1 1 1 0 0 1 0
+ 1 1 0 0 0 0 1 0
+ 0 0 0 0 1 1 0 0
+ 0 0 1 1 0 0 0 0
+Diagonal of A^2: 5 4 5 4 5 3 2 2
+Matrix W = A^20:
+  346463  505005  372872  406935  226635  378002  516949  848636
+  505005   75480  129994  788854  383263  946384   25336  436882
+  372872  129994  388913  387068  852962  574737   25384  278225
+  406935  788854  387068  957546  466927  194214  766606  272713
+  226635  383263  852962  466927  890828  554247  635375  336581
+  378002  946384  574737  194214  554247   98838  151939  455409
+  516949   25336   25384  766606  635375  151939  110800  483436
+  848636  436882  278225  272713  336581  455409  483436  881175
+Multiplications: 19 (Method 1) and 5 (Method 2)
+Plans: 1284 (Method 1, det calls 8660) and 1284 (Method 2, groups checked 6435)
+P5 SIGNATURE = 81265500
+
+SMS Report: KAREZ608531:9H9F/4M#4H8FE/3L7H7FE/3LD6H8E/3LD6HI7E/3LD6HI7E/3L2D4H9E/3L2D10E3G/5D4A6EG2C/6DJ3A5E3C/D#K3D5A3B4C/D2K3D5A3B4C/6D#4A3B4C
+Length 132, SMS needed 1, hash 181456588
+ROUND TRIP: OK
+No  Code    Basin      Demand    Received  Percent
+ 1  JJ-620    F        164175        2800       1%
+ 2  BU-838    A         42000       22455      53%
+ 3  BP-568    E        171525       55874      32%
+ 4  DX-889    H        267000         552       0%
+ 5  PT-349    D        332325        4145       1%
+ 6  VR-782    K        406125           0       0%
+ 7  ZO-958    A        141300       75545      53%
+ 8  FK-864    H        120000         248       0%
+ 9  BD-906    E        411750      134126      32%
+10  MF-187    L         27450           0       0%
+11  OR-458    L         90900           0       0%
+12  DE-679    D        405225        5055       1%
+Delivered 300800 litres, cut off 0, water left 247200 litres.
+P6 SIGNATURE = 30484267
+FINAL = 773615355
+
+P0 SIGNATURE = 77265721
+P1 SIGNATURE = 682756757
+P2 SIGNATURE = 469866165
+P3 SIGNATURE = 10282759
+P4 SIGNATURE = 497548911
+P5 SIGNATURE = 81265500
+P6 SIGNATURE = 30484267
+FINAL = 773615355
+
+>> FIND JJ-620
+FIND JJ-620: mohalla 1 (type R, size 2189, demand 164175, location (19, 76)) found in 3 comparisons.
+>> FIND AF-567
+FIND AF-567: not found (3 comparisons).
+>> QUIT 
