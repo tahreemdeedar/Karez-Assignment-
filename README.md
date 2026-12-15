@@ -1,5 +1,5 @@
 # Karez-Assignment-
-A C++ program that creates a fake city using Student and Distributes water.
+A C++ program that creates a fake city using Student ID and Distributes water.
 
 Makes the villages (hospitals, schools, farms, homes)
 
